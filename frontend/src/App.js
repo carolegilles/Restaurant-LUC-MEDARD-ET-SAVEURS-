@@ -227,6 +227,45 @@ const Home = () => {
               </div>
               <p className="text-gray-400 text-lg">Plat traditionnel camerounais aux feuilles de ndolé et viande</p>
             </div>
+
+            {/* NDOLÉ POISSON FUMÉ */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">NDOLÉ POISSON FUMÉ</h4>
+                <span className="text-orange-500 text-2xl font-bold">18€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Ndolé authentique au poisson fumé</p>
+            </div>
+
+            {/* NDOLÉ ROYAL */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">NDOLÉ ROYAL</h4>
+                <div className="flex items-center space-x-2">
+                  <span className="text-gray-500 text-xl line-through">28€</span>
+                  <span className="text-orange-500 text-2xl font-bold">25€</span>
+                </div>
+              </div>
+              <p className="text-gray-400 text-lg">Viande, poisson fumé, crevette dans une sauce ndolé délicieuse</p>
+            </div>
+
+            {/* SAKASAKA */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">SAKASAKA</h4>
+                <span className="text-orange-500 text-2xl font-bold">15€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Feuilles de manioc cuisinées selon la tradition congolaise</p>
+            </div>
+
+            {/* SAUCE GOMBO */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">SAUCE GOMBO</h4>
+                <span className="text-orange-500 text-2xl font-bold">18€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Viande ou poisson fumé en sauce gombo</p>
+            </div>
           </div>
         </div>
 
