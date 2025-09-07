@@ -83,7 +83,7 @@ const Home = () => {
         <div 
           className="h-96 w-full bg-cover bg-center relative"
           style={{
-            backgroundImage: "url('https://customer-assets.emergentagent.com/job_luc-medard-resto/artifacts/5x6ysoje_Screenshot_20250818_023835_WeChat.jpg')",
+            backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/cturuniv_Screenshot_20240818_024215_WeChat.jpg')",
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}
