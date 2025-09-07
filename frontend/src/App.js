@@ -290,10 +290,10 @@ const Home = () => {
                     className="absolute inset-0 overflow-hidden"
                     style={{
                       backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/9bh02isi_Screenshot_20250907_235953_Gallery.jpg')",
-                      backgroundSize: "140%",
+                      backgroundSize: "200%",
                       backgroundRepeat: "no-repeat",
                       backgroundPosition: "center center",
-                      transform: "rotate(-15deg) scale(1.2)",
+                      transform: "rotate(-15deg) scale(1.5)",
                       transformOrigin: "center center",
                       filter: "brightness(1.4) contrast(1.3) saturate(1.5)",
                     }}
