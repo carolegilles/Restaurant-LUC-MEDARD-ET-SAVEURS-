@@ -262,7 +262,9 @@ const Home = () => {
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">SAUCE GOMBO</h4>
-                <span className="text-orange-500 text-2xl font-bold">18€</span>
+                <div className="flex items-center space-x-2">
+                  <span className="text-orange-500 text-2xl font-bold">18€ - 20€</span>
+                </div>
               </div>
               <p className="text-gray-400 text-lg">Viande ou poisson fumé en sauce gombo</p>
             </div>
