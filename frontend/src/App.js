@@ -328,18 +328,6 @@ const Home = () => {
                 </div>
                 <p className="text-gray-400 text-lg">Poule dure entière braisée ou en bouillon</p>
               </div>
-                <div className="absolute inset-0 bg-black/40 rounded-lg"></div>
-                <div className="relative z-10">
-                  <div className="flex justify-between items-start mb-2">
-                    <h4 className="text-white text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
-                    <div className="flex items-center space-x-2">
-                      <span className="text-gray-500 text-xl line-through">28€</span>
-                      <span className="text-orange-500 text-2xl font-bold">25€</span>
-                    </div>
-                  </div>
-                  <p className="text-gray-400 text-lg">Poule dure entière braisée ou en bouillon</p>
-                </div>
-              </div>
 
               {/* PORC BRAISÉ */}
               <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
