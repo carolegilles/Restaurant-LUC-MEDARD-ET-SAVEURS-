@@ -108,13 +108,42 @@ const Home = () => {
           </h2>
         </div>
 
-        {/* Nos Section - Copier/Coller exact */}
-        <div className="border-2 border-orange-500 rounded-lg p-8 w-full max-w-2xl mx-auto">
-          <div className="flex items-center justify-center">
+        {/* Nos Accompagnements Section - Copier/Coller exact de la 4ème capture */}
+        <div className="border-2 border-orange-500 rounded-lg p-8 w-full max-w-4xl mx-auto mb-16">
+          <div className="flex items-center justify-center mb-6">
             <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center mr-4">
               <span className="text-3xl">🍽️</span>
             </div>
-            <h3 className="text-orange-500 text-4xl font-bold">Nos</h3>
+            <h3 className="text-orange-500 text-4xl font-bold">Nos Accompagnements</h3>
+          </div>
+          
+          <p className="text-white text-xl text-center mb-8">Tous nos plats peuvent être accompagnés de :</p>
+          
+          <div className="grid grid-cols-2 gap-4">
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Riz</p>
+            </div>
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Haricots verts</p>
+            </div>
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Semoule</p>
+            </div>
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Plantain frit/vapeur</p>
+            </div>
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Frites pommes de terre</p>
+            </div>
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Bâton de manioc</p>
+            </div>
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Chikuang (manioc)</p>
+            </div>
+            <div className="bg-slate-600 rounded-lg p-4 text-center">
+              <p className="text-white font-medium">• Légumes du jour</p>
+            </div>
           </div>
         </div>
       </div>
