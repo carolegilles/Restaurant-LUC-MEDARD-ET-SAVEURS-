@@ -337,6 +337,39 @@ const Home = () => {
                 </div>
                 <p className="text-gray-400 text-lg">Porc braisé aux épices africaines</p>
               </div>
+
+              {/* CHÈVRE BRAISÉ (NTABA) */}
+              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                <div className="flex justify-between items-start mb-2">
+                  <h4 className="text-white text-2xl font-bold">CHÈVRE BRAISÉ (NTABA)</h4>
+                  <div className="flex items-center space-x-2">
+                    <span className="text-gray-500 text-xl line-through">18€</span>
+                    <span className="text-orange-500 text-2xl font-bold">16€</span>
+                  </div>
+                </div>
+                <p className="text-gray-400 text-lg">Chèvre braisé ou en bouillon, spécialité franco-africaine</p>
+              </div>
+
+              {/* POISSON BAR BRAISÉ */}
+              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                <div className="flex justify-between items-start mb-2">
+                  <h4 className="text-white text-2xl font-bold">POISSON BAR BRAISÉ</h4>
+                  <div className="flex items-center space-x-2">
+                    <span className="text-gray-500 text-xl line-through">40€</span>
+                    <span className="text-orange-500 text-2xl font-bold">35€</span>
+                  </div>
+                </div>
+                <p className="text-gray-400 text-lg">Bar frais braisé (selon taille)</p>
+              </div>
+
+              {/* MAQUEREAU BRAISÉ */}
+              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                <div className="flex justify-between items-start mb-2">
+                  <h4 className="text-white text-2xl font-bold">MAQUEREAU BRAISÉ</h4>
+                  <span className="text-orange-500 text-2xl font-bold">20€</span>
+                </div>
+                <p className="text-gray-400 text-lg">Maquereau braisé aux épices africaines</p>
+              </div>
             </div>
           </div>
         </div>
