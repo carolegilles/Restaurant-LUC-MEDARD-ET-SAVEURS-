@@ -294,19 +294,8 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Liste des braisés avec image de poulet en fond */}
-          <div 
-            className="space-y-6 relative p-8 rounded-lg"
-            style={{
-              backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-              backgroundSize: "120%",
-              backgroundRepeat: "no-repeat",
-              backgroundPosition: "center center",
-              filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
-            }}
-          >
-            <div className="absolute inset-0 bg-black/25 rounded-lg"></div>
-            
+          {/* Liste des braisés */}
+          <div className="space-y-6 relative p-8 rounded-lg">
             <div className="relative z-10 space-y-6">
               {/* POULET BRAISÉ 1/2 */}
               <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
