@@ -78,7 +78,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Spécialités Section - Copier/Coller exact */}
+      {/* Spécialités Section - Copier/Coller exact après "NOUS TROUVER" */}
       <div className="relative mb-16 w-full">
         <div 
           className="h-96 w-full bg-cover bg-center relative"
