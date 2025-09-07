@@ -193,10 +193,10 @@ const Home = () => {
         <div className="w-full h-16 bg-black mb-8"></div>
 
         {/* SPÉCIALITÉS FRANCO-AFRICAINES Section - Copier/Coller exact de la 6ème capture */}
-        <div className="w-full max-w-4xl mx-auto mb-16">
-          {/* Image de décoration tropicale du restaurant */}
+        <div className="w-full mb-16">
+          {/* Image de décoration tropicale du restaurant - étirée sur toute la largeur */}
           <div 
-            className="h-32 w-full bg-cover bg-center relative rounded-lg mb-8 overflow-hidden"
+            className="h-32 w-screen bg-cover bg-center relative -mx-6 md:-mx-8 lg:-mx-12 mb-8 overflow-hidden"
             style={{
               backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/11eequxw_20250907_011323.jpg')",
               backgroundSize: "cover",
@@ -208,7 +208,7 @@ const Home = () => {
           </div>
 
           {/* Titre SPÉCIALITÉS FRANCO-AFRICAINES avec bordure orange */}
-          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
+          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8 max-w-4xl mx-auto">
             <div className="flex items-center justify-center">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
                 <span className="text-2xl">🍽️</span>
