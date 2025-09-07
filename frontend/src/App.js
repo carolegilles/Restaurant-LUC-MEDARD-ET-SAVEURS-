@@ -287,13 +287,13 @@ const Home = () => {
                 <div className="space-y-6 relative p-6">
                   {/* Image de poulet inclinée et grossie */}
                   <div 
-                    className="absolute inset-0"
+                    className="absolute inset-0 overflow-hidden"
                     style={{
                       backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/9bh02isi_Screenshot_20250907_235953_Gallery.jpg')",
-                      backgroundSize: "120%",
+                      backgroundSize: "140%",
                       backgroundRepeat: "no-repeat",
                       backgroundPosition: "center center",
-                      transform: "rotate(-15deg) scale(1.1)",
+                      transform: "rotate(-15deg) scale(1.2)",
                       transformOrigin: "center center",
                       filter: "brightness(1.4) contrast(1.3) saturate(1.5)",
                     }}
