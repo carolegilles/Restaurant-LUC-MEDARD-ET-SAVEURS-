@@ -192,13 +192,15 @@ const Home = () => {
         <div className="w-full max-w-4xl mx-auto mb-16">
           {/* Image de décoration tropicale du restaurant */}
           <div 
-            className="h-32 w-full bg-cover bg-center relative rounded-lg mb-8"
+            className="h-32 w-full bg-cover bg-center relative rounded-lg mb-8 overflow-hidden"
             style={{
               backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/11eequxw_20250907_011323.jpg')",
               backgroundSize: "cover",
               backgroundPosition: "center",
+              filter: "brightness(1.3) contrast(1.2) saturate(1.4)",
             }}
           >
+            <div className="absolute inset-0 bg-gradient-to-r from-green-400/20 via-orange-400/10 to-yellow-400/20 mix-blend-overlay"></div>
           </div>
 
           {/* Titre SPÉCIALITÉS FRANCO-AFRICAINES avec bordure orange */}
