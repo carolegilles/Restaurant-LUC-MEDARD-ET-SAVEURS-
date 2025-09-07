@@ -284,17 +284,21 @@ const Home = () => {
             <div className="space-y-6 relative p-8 rounded-lg">
               <div className="relative z-10 space-y-6">
                 {/* Zone avec poulet en fond pour les 3 premiers menus seulement */}
-                <div 
-                  className="space-y-6 relative p-6"
-                  style={{
-                    backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/9bh02isi_Screenshot_20250907_235953_Gallery.jpg')",
-                    backgroundSize: "110%",
-                    backgroundRepeat: "no-repeat",
-                    backgroundPosition: "center center",
-                    transform: "rotate(-5deg)",
-                    filter: "brightness(1.4) contrast(1.3) saturate(1.5)",
-                  }}
-                >
+                <div className="space-y-6 relative p-6">
+                  {/* Image de poulet inclinée et grossie */}
+                  <div 
+                    className="absolute inset-0"
+                    style={{
+                      backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/9bh02isi_Screenshot_20250907_235953_Gallery.jpg')",
+                      backgroundSize: "120%",
+                      backgroundRepeat: "no-repeat",
+                      backgroundPosition: "center center",
+                      transform: "rotate(-8deg) scale(1.1)",
+                      transformOrigin: "center center",
+                      filter: "brightness(1.4) contrast(1.3) saturate(1.5)",
+                    }}
+                  ></div>
+                  
                   <div className="absolute inset-0 bg-black/25"></div>
                   
                   <div className="relative z-10 space-y-6">
