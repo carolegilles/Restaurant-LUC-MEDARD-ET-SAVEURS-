@@ -283,9 +283,22 @@ const Home = () => {
         </div>
 
         {/* BRAISÉS AFRICAINS Section - Copier/Coller exact de la 8ème capture */}
-        <div className="w-full max-w-4xl mx-auto mb-16">
+        <div className="w-full mb-16">
+          {/* Image de poulet braisé en fond d'écran - étirée sur toute la largeur */}
+          <div 
+            className="h-40 w-screen bg-cover bg-center relative -mx-6 md:-mx-8 lg:-mx-12 mb-8 overflow-hidden"
+            style={{
+              backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+              filter: "brightness(1.2) contrast(1.1) saturate(1.3)",
+            }}
+          >
+            <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/30"></div>
+          </div>
+
           {/* Titre BRAISÉS AFRICAINS avec bordure orange */}
-          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
+          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8 max-w-4xl mx-auto">
             <div className="flex items-center justify-center">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
                 <span className="text-2xl">🔥</span>
