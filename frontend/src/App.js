@@ -192,7 +192,7 @@ const Home = () => {
         <div className="w-full max-w-4xl mx-auto mb-16">
           {/* Image de décoration tropicale du restaurant */}
           <div 
-            className="h-64 w-full bg-cover bg-center relative rounded-lg mb-8"
+            className="h-32 w-full bg-cover bg-center relative rounded-lg mb-8"
             style={{
               backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/11eequxw_20250907_011323.jpg')",
               backgroundSize: "cover",
