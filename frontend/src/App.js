@@ -78,19 +78,19 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Spécialités Section */}
-      <div className="relative mb-16">
+      {/* Spécialités Section avec image de crevettes */}
+      <div className="relative mb-16 w-full">
         <div 
-          className="h-80 bg-cover bg-center relative"
+          className="h-96 w-full bg-cover bg-center relative"
           style={{
-            backgroundImage: "url('https://customer-assets.emergentagent.com/job_luc-medard-resto/artifacts/5x6ysoje_Screenshot_20250818_023835_WeChat.jpg')",
-            backgroundPosition: "center center",
+            backgroundImage: "linear-gradient(to right, rgba(255,102,0,0.8), rgba(255,102,0,0.6)), url('https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
           }}
         >
-          <div className="absolute inset-0 bg-black bg-opacity-30"></div>
           <div className="absolute inset-0 flex items-center justify-center">
-            <div className="bg-orange-500 text-white px-12 py-4 rounded-full">
-              <h2 className="text-2xl md:text-3xl font-bold">Nos Spécialités Franco-Africaines</h2>
+            <div className="bg-orange-500 text-white px-16 py-6 rounded-full shadow-2xl">
+              <h2 className="text-3xl md:text-4xl font-bold whitespace-nowrap">Nos Spécialités Franco-Africaines</h2>
             </div>
           </div>
         </div>
