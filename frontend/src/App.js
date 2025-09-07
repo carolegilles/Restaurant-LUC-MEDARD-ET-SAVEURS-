@@ -81,13 +81,15 @@ const Home = () => {
       {/* Section avec image de crevette et texte "NOS SPÉCIALITÉS FRANCO-AFRICAINES" */}
       <div className="relative mb-16 w-full">
         <div 
-          className="h-96 w-full bg-cover bg-center relative"
+          className="h-32 w-screen bg-cover bg-center relative -mx-6 md:-mx-8 lg:-mx-12 mb-8 overflow-hidden"
           style={{
             backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/cturuniv_Screenshot_20240818_024215_WeChat.jpg')",
             backgroundSize: "cover",
             backgroundPosition: "center",
+            filter: "brightness(1.4) contrast(1.1) saturate(1.2)",
           }}
         >
+          <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-transparent"></div>
           <div className="absolute inset-0 flex items-center justify-center px-4">
             <div className="bg-orange-500 text-white px-8 py-4 rounded-full shadow-2xl max-w-full">
               <h2 className="text-2xl md:text-3xl font-bold text-center">NOS SPÉCIALITÉS FRANCO-AFRICAINES</h2>
@@ -96,7 +98,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Menu Section - Copier/Coller exact */}
+      {/* Menu Section */}
       <div className="px-6 py-16 text-center">
         <div className="mb-8">
           <h2 className="text-6xl md:text-7xl font-bold mb-4">
@@ -108,7 +110,7 @@ const Home = () => {
           </h2>
         </div>
 
-        {/* Nos Accompagnements Section - Copier/Coller exact de la 4ème capture */}
+        {/* Nos Accompagnements Section */}
         <div className="border-2 border-orange-500 rounded-lg p-8 w-full max-w-4xl mx-auto mb-16">
           <div className="flex items-center justify-center mb-6">
             <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-3">
@@ -147,9 +149,8 @@ const Home = () => {
           </div>
         </div>
 
-        {/* ENTRÉES Section - Copier/Coller exact de la 5ème capture */}
+        {/* ENTRÉES Section */}
         <div className="w-full max-w-4xl mx-auto mb-16">
-          {/* Titre ENTRÉES avec bordure orange */}
           <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
             <div className="flex items-center justify-center">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
@@ -159,9 +160,7 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Liste des entrées */}
           <div className="space-y-6">
-            {/* Salade d'Avocat crevettes */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">Salade d'Avocat crevettes</h4>
@@ -170,7 +169,6 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Avocat, Crevette, Sauce Cocktail</p>
             </div>
 
-            {/* Salade de Crudités */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">Salade de Crudités</h4>
@@ -179,7 +177,6 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Laitue, carottes, oignons, Tomates</p>
             </div>
 
-            {/* Œuf Mayonnaise */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">Œuf Mayonnaise</h4>
@@ -188,13 +185,13 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Œuf dur, laitue, sauce Vinaigrette</p>
             </div>
           </div>
+        </div>
 
         {/* Espace de fond noir entre la verdure et les entrées */}
         <div className="w-full h-16 bg-black mb-8"></div>
 
-        {/* SPÉCIALITÉS FRANCO-AFRICAINES Section - Copier/Coller exact de la 6ème capture */}
+        {/* SPÉCIALITÉS FRANCO-AFRICAINES Section */}
         <div className="w-full mb-16">
-          {/* Image de décoration tropicale du restaurant - étirée sur toute la largeur */}
           <div 
             className="h-32 w-screen bg-cover bg-center relative -mx-6 md:-mx-8 lg:-mx-12 mb-8 overflow-hidden"
             style={{
@@ -207,7 +204,6 @@ const Home = () => {
             <div className="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-transparent"></div>
           </div>
 
-          {/* Titre SPÉCIALITÉS FRANCO-AFRICAINES avec bordure orange */}
           <div className="border-2 border-orange-500 rounded-lg p-6 mb-8 max-w-4xl mx-auto">
             <div className="flex items-center justify-center">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
@@ -217,9 +213,7 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Liste des spécialités */}
-          <div className="space-y-6">
-            {/* NDOLÉ VIANDE */}
+          <div className="max-w-4xl mx-auto space-y-6 mb-16">
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">NDOLÉ VIANDE</h4>
@@ -228,7 +222,6 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Plat traditionnel camerounais aux feuilles de ndolé et viande</p>
             </div>
 
-            {/* NDOLÉ POISSON FUMÉ */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">NDOLÉ POISSON FUMÉ</h4>
@@ -237,7 +230,6 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Ndolé authentique au poisson fumé</p>
             </div>
 
-            {/* NDOLÉ ROYAL */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">NDOLÉ ROYAL</h4>
@@ -249,7 +241,6 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Viande, poisson fumé, crevette dans une sauce ndolé délicieuse</p>
             </div>
 
-            {/* SAKASAKA */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">SAKASAKA</h4>
@@ -258,7 +249,6 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Feuilles de manioc cuisinées selon la tradition congolaise</p>
             </div>
 
-            {/* SAUCE GOMBO */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">SAUCE GOMBO</h4>
@@ -269,7 +259,6 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Viande ou poisson fumé en sauce gombo</p>
             </div>
 
-            {/* SAUCE D'ARACHIDE */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
                 <h4 className="text-white text-2xl font-bold">SAUCE D'ARACHIDE</h4>
@@ -280,95 +269,87 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Viande ou poisson fumé en sauce d'arachide</p>
             </div>
           </div>
-        </div>
 
-        {/* BRAISÉS AFRICAINS Section - avec poulet en fond d'écran pour réduire la longueur */}
-        <div className="w-full max-w-4xl mx-auto mb-16">
-          {/* Titre BRAISÉS AFRICAINS avec bordure orange */}
-          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
-            <div className="flex items-center justify-center">
-              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
-                <span className="text-2xl">🔥</span>
+          {/* BRAISÉS AFRICAINS Section avec poulet en fond de toute la section */}
+          <div className="w-full max-w-4xl mx-auto mb-16">
+            <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
+              <div className="flex items-center justify-center">
+                <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
+                  <span className="text-2xl">🔥</span>
+                </div>
+                <h3 className="text-orange-500 text-2xl md:text-3xl font-bold text-center">BRAISÉS AFRICAINS</h3>
               </div>
-              <h3 className="text-orange-500 text-2xl md:text-3xl font-bold text-center">BRAISÉS AFRICAINS</h3>
             </div>
-          </div>
 
-          {/* Liste des braisés avec image de poulet en fond de TOUTE la section */}
-          <div 
-            className="space-y-6 relative p-8 rounded-lg"
-            style={{
-              backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-              backgroundSize: "140%",
-              backgroundRepeat: "no-repeat",
-              backgroundPosition: "center center",
-              filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
-            }}
-          >
-            <div className="absolute inset-0 bg-black/25 rounded-lg"></div>
-            
-            <div className="relative z-10 space-y-6">
-              {/* POULET BRAISÉ 1/2 */}
-              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
-                <div className="flex justify-between items-start mb-2">
-                  <h4 className="text-white text-2xl font-bold">POULET BRAISÉ 1/2</h4>
-                  <span className="text-orange-500 text-2xl font-bold">15€</span>
-                </div>
-                <p className="text-gray-400 text-lg">Quart de poulet braisé à l'africaine</p>
-              </div>
-
-              {/* POULE BRAISÉ ENTIÈRE */}
-              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
-                <div className="flex justify-between items-start mb-2">
-                  <h4 className="text-white text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
-                  <div className="flex items-center space-x-2">
-                    <span className="text-gray-500 text-xl line-through">28€</span>
-                    <span className="text-orange-500 text-2xl font-bold">25€</span>
+            <div 
+              className="space-y-6 relative p-8 rounded-lg"
+              style={{
+                backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
+                backgroundSize: "140%",
+                backgroundRepeat: "no-repeat",
+                backgroundPosition: "center center",
+                filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
+              }}
+            >
+              <div className="absolute inset-0 bg-black/25 rounded-lg"></div>
+              
+              <div className="relative z-10 space-y-6">
+                <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                  <div className="flex justify-between items-start mb-2">
+                    <h4 className="text-white text-2xl font-bold">POULET BRAISÉ 1/2</h4>
+                    <span className="text-orange-500 text-2xl font-bold">15€</span>
                   </div>
+                  <p className="text-gray-400 text-lg">Quart de poulet braisé à l'africaine</p>
                 </div>
-                <p className="text-gray-400 text-lg">Poule dure entière braisée ou en bouillon</p>
-              </div>
 
-              {/* PORC BRAISÉ */}
-              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
-                <div className="flex justify-between items-start mb-2">
-                  <h4 className="text-white text-2xl font-bold">PORC BRAISÉ</h4>
-                  <span className="text-orange-500 text-2xl font-bold">15€</span>
-                </div>
-                <p className="text-gray-400 text-lg">Porc braisé aux épices africaines</p>
-              </div>
-
-              {/* CHÈVRE BRAISÉ (NTABA) */}
-              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
-                <div className="flex justify-between items-start mb-2">
-                  <h4 className="text-white text-2xl font-bold">CHÈVRE BRAISÉ (NTABA)</h4>
-                  <div className="flex items-center space-x-2">
-                    <span className="text-gray-500 text-xl line-through">18€</span>
-                    <span className="text-orange-500 text-2xl font-bold">16€</span>
+                <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                  <div className="flex justify-between items-start mb-2">
+                    <h4 className="text-white text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
+                    <div className="flex items-center space-x-2">
+                      <span className="text-gray-500 text-xl line-through">28€</span>
+                      <span className="text-orange-500 text-2xl font-bold">25€</span>
+                    </div>
                   </div>
+                  <p className="text-gray-400 text-lg">Poule dure entière braisée ou en bouillon</p>
                 </div>
-                <p className="text-gray-400 text-lg">Chèvre braisé ou en bouillon, spécialité franco-africaine</p>
-              </div>
 
-              {/* POISSON BAR BRAISÉ */}
-              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
-                <div className="flex justify-between items-start mb-2">
-                  <h4 className="text-white text-2xl font-bold">POISSON BAR BRAISÉ</h4>
-                  <div className="flex items-center space-x-2">
-                    <span className="text-gray-500 text-xl line-through">40€</span>
-                    <span className="text-orange-500 text-2xl font-bold">35€</span>
+                <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                  <div className="flex justify-between items-start mb-2">
+                    <h4 className="text-white text-2xl font-bold">PORC BRAISÉ</h4>
+                    <span className="text-orange-500 text-2xl font-bold">15€</span>
                   </div>
+                  <p className="text-gray-400 text-lg">Porc braisé aux épices africaines</p>
                 </div>
-                <p className="text-gray-400 text-lg">Bar frais braisé (selon taille)</p>
-              </div>
 
-              {/* MAQUEREAU BRAISÉ */}
-              <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
-                <div className="flex justify-between items-start mb-2">
-                  <h4 className="text-white text-2xl font-bold">MAQUEREAU BRAISÉ</h4>
-                  <span className="text-orange-500 text-2xl font-bold">20€</span>
+                <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                  <div className="flex justify-between items-start mb-2">
+                    <h4 className="text-white text-2xl font-bold">CHÈVRE BRAISÉ (NTABA)</h4>
+                    <div className="flex items-center space-x-2">
+                      <span className="text-gray-500 text-xl line-through">18€</span>
+                      <span className="text-orange-500 text-2xl font-bold">16€</span>
+                    </div>
+                  </div>
+                  <p className="text-gray-400 text-lg">Chèvre braisé ou en bouillon, spécialité franco-africaine</p>
                 </div>
-                <p className="text-gray-400 text-lg">Maquereau braisé aux épices africaines</p>
+
+                <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                  <div className="flex justify-between items-start mb-2">
+                    <h4 className="text-white text-2xl font-bold">POISSON BAR BRAISÉ</h4>
+                    <div className="flex items-center space-x-2">
+                      <span className="text-gray-500 text-xl line-through">40€</span>
+                      <span className="text-orange-500 text-2xl font-bold">35€</span>
+                    </div>
+                  </div>
+                  <p className="text-gray-400 text-lg">Bar frais braisé (selon taille)</p>
+                </div>
+
+                <div className="bg-gray-800/30 rounded-lg p-6 border border-gray-700">
+                  <div className="flex justify-between items-start mb-2">
+                    <h4 className="text-white text-2xl font-bold">MAQUEREAU BRAISÉ</h4>
+                    <span className="text-orange-500 text-2xl font-bold">20€</span>
+                  </div>
+                  <p className="text-gray-400 text-lg">Maquereau braisé aux épices africaines</p>
+                </div>
               </div>
             </div>
           </div>
