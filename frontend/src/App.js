@@ -78,24 +78,6 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Spécialités Section - Copier/Coller exact après "NOUS TROUVER" */}
-      <div className="relative mb-16 w-full">
-        <div 
-          className="h-96 w-full bg-cover bg-center relative"
-          style={{
-            backgroundImage: "url('https://customer-assets.emergentagent.com/job_luc-medard-resto/artifacts/5x6ysoje_Screenshot_20250818_023835_WeChat.jpg')",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-          }}
-        >
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="bg-orange-500 text-white px-16 py-4 rounded-full shadow-2xl">
-              <h2 className="text-3xl md:text-4xl font-bold whitespace-nowrap">Nos Spécialités Franco-Africaines</h2>
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* Menu Section - Copier/Coller exact */}
       <div className="px-6 py-16 text-center">
         <div className="mb-8">
