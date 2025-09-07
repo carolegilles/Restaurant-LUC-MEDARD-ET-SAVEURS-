@@ -268,6 +268,42 @@ const Home = () => {
               </div>
               <p className="text-gray-400 text-lg">Viande ou poisson fumé en sauce gombo</p>
             </div>
+
+            {/* SAUCE D'ARACHIDE */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">SAUCE D'ARACHIDE</h4>
+                <div className="flex items-center space-x-2">
+                  <span className="text-orange-500 text-2xl font-bold">18€ - 20€</span>
+                </div>
+              </div>
+              <p className="text-gray-400 text-lg">Viande ou poisson fumé en sauce d'arachide</p>
+            </div>
+          </div>
+        </div>
+
+        {/* BRAISÉS AFRICAINS Section - Copier/Coller exact de la 8ème capture */}
+        <div className="w-full max-w-4xl mx-auto mb-16">
+          {/* Titre BRAISÉS AFRICAINS avec bordure orange */}
+          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
+            <div className="flex items-center justify-center">
+              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
+                <span className="text-2xl">🔥</span>
+              </div>
+              <h3 className="text-orange-500 text-2xl md:text-3xl font-bold text-center">BRAISÉS AFRICAINS</h3>
+            </div>
+          </div>
+
+          {/* Liste des braisés */}
+          <div className="space-y-6">
+            {/* POULET BRAISÉ 1/4 */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">POULET BRAISÉ 1/4</h4>
+                <span className="text-orange-500 text-2xl font-bold">15€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Quart de poulet braisé à l'africaine</p>
+            </div>
           </div>
         </div>
 
