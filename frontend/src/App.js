@@ -299,10 +299,10 @@ const Home = () => {
             className="space-y-6 relative p-8 rounded-lg"
             style={{
               backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-              backgroundSize: "150% 80%",
+              backgroundSize: "120%",
               backgroundRepeat: "no-repeat",
               backgroundPosition: "center center",
-              filter: "brightness(1.5) contrast(1.3) saturate(1.5)",
+              filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
             }}
           >
             <div className="absolute inset-0 bg-black/25 rounded-lg"></div>
