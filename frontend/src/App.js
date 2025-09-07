@@ -299,15 +299,16 @@ const Home = () => {
             className="space-y-6 relative p-8 rounded-lg"
             style={{
               backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-              backgroundSize: "120%",
+              backgroundSize: "cover",
               backgroundRepeat: "no-repeat",
-              backgroundPosition: "center",
+              backgroundPosition: "center center",
+              transform: "scaleX(1.5)",
               filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
             }}
           >
             <div className="absolute inset-0 bg-black/20 rounded-lg"></div>
             
-            <div className="relative z-10 space-y-6">
+            <div className="relative z-10 space-y-6" style={{ transform: "scaleX(0.67)" }}>
               {/* POULET BRAISÉ 1/2 */}
               <div className="bg-gray-800/40 rounded-lg p-6 border border-gray-700">
                 <div className="flex justify-between items-start mb-2">
