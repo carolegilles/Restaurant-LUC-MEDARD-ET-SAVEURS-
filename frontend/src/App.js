@@ -283,11 +283,11 @@ const Home = () => {
 
             <div className="space-y-6 relative p-8 rounded-lg">
               <div className="relative z-10 space-y-6">
-                {/* Section BRAISÉS AFRICAINS avec VOTRE image de poulet exacte */}
+                {/* Section BRAISÉS AFRICAINS avec VOTRE vraie image de poulet */}
                 <div 
                   className="space-y-6 relative p-6"
                   style={{
-                    backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/e275jztq_Screenshot_20250907_235458_Gallery.jpg')",
+                    backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/6qwl3u85_Screenshot_20250907_235953_Gallery.jpg')",
                     backgroundSize: "cover",
                     backgroundRepeat: "no-repeat",
                     backgroundPosition: "center center",
