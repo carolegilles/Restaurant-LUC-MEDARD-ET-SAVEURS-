@@ -299,17 +299,17 @@ const Home = () => {
             className="space-y-6 relative p-8 rounded-lg"
             style={{
               backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-              backgroundSize: "contain",
+              backgroundSize: "120%",
               backgroundRepeat: "no-repeat",
               backgroundPosition: "center",
-              filter: "brightness(1.2) contrast(1.1) saturate(1.3)",
+              filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
             }}
           >
-            <div className="absolute inset-0 bg-black/30 rounded-lg"></div>
+            <div className="absolute inset-0 bg-black/20 rounded-lg"></div>
             
             <div className="relative z-10 space-y-6">
               {/* POULET BRAISÉ 1/2 */}
-              <div className="bg-gray-800/60 rounded-lg p-6 border border-gray-700">
+              <div className="bg-gray-800/40 rounded-lg p-6 border border-gray-700">
                 <div className="flex justify-between items-start mb-2">
                   <h4 className="text-white text-2xl font-bold">POULET BRAISÉ 1/2</h4>
                   <span className="text-orange-500 text-2xl font-bold">15€</span>
@@ -318,7 +318,7 @@ const Home = () => {
               </div>
 
               {/* POULE BRAISÉ ENTIÈRE */}
-              <div className="bg-gray-800/60 rounded-lg p-6 border border-gray-700">
+              <div className="bg-gray-800/40 rounded-lg p-6 border border-gray-700">
                 <div className="flex justify-between items-start mb-2">
                   <h4 className="text-white text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
                   <div className="flex items-center space-x-2">
@@ -330,7 +330,7 @@ const Home = () => {
               </div>
 
               {/* PORC BRAISÉ */}
-              <div className="bg-gray-800/60 rounded-lg p-6 border border-gray-700">
+              <div className="bg-gray-800/40 rounded-lg p-6 border border-gray-700">
                 <div className="flex justify-between items-start mb-2">
                   <h4 className="text-white text-2xl font-bold">PORC BRAISÉ</h4>
                   <span className="text-orange-500 text-2xl font-bold">15€</span>
