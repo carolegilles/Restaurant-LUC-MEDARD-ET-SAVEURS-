@@ -297,7 +297,7 @@ const Home = () => {
                   className="bg-gray-800/20 rounded-lg p-6 border border-gray-700 relative overflow-hidden"
                   style={{
                     backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-                    backgroundSize: "cover",
+                    backgroundSize: "120%",
                     backgroundRepeat: "no-repeat",
                     backgroundPosition: "center center",
                     filter: "brightness(1.3) contrast(1.2) saturate(1.4)",
