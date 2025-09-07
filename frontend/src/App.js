@@ -90,7 +90,7 @@ const Home = () => {
         >
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="bg-orange-500 text-white px-16 py-4 rounded-full shadow-2xl">
-              <h2 className="text-3xl md:text-4xl font-bold whitespace-nowrap">Nos Spécialités Franco-Africaines</h2>
+              <h2 className="text-3xl md:text-4xl font-bold whitespace-nowrap">NOS SPÉCIALITÉS FRANCO-AFRICAINES</h2>
             </div>
           </div>
         </div>
