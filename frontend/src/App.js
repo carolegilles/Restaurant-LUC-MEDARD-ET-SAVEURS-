@@ -288,38 +288,37 @@ const Home = () => {
                   className="space-y-6 relative p-6"
                   style={{
                     backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/6qwl3u85_Screenshot_20250907_235953_Gallery.jpg')",
-                    backgroundSize: "cover",
+                    backgroundSize: "contain",
                     backgroundRepeat: "no-repeat",
                     backgroundPosition: "center center",
                   }}
                 >
-                  
                   <div className="relative z-10 space-y-6">
-                    <div className="bg-gray-800/20 rounded-lg p-6 border border-gray-700">
+                    <div className="bg-white/80 rounded-lg p-6 border border-gray-700">
                       <div className="flex justify-between items-start mb-2">
-                        <h4 className="text-white text-2xl font-bold drop-shadow-2xl">POULET BRAISÉ 1/2</h4>
-                        <span className="text-orange-500 text-2xl font-bold drop-shadow-2xl">15€</span>
+                        <h4 className="text-black text-2xl font-bold">POULET BRAISÉ 1/2</h4>
+                        <span className="text-orange-500 text-2xl font-bold">15€</span>
                       </div>
-                      <p className="text-white text-lg drop-shadow-2xl">Quart de poulet braisé à l'africaine</p>
+                      <p className="text-black text-lg">Quart de poulet braisé à l'africaine</p>
                     </div>
 
-                    <div className="bg-gray-800/20 rounded-lg p-6 border border-gray-700">
+                    <div className="bg-white/80 rounded-lg p-6 border border-gray-700">
                       <div className="flex justify-between items-start mb-2">
-                        <h4 className="text-white text-2xl font-bold drop-shadow-2xl">POULE BRAISÉ ENTIÈRE</h4>
+                        <h4 className="text-black text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
                         <div className="flex items-center space-x-2">
-                          <span className="text-white text-xl line-through drop-shadow-2xl">28€</span>
-                          <span className="text-orange-500 text-2xl font-bold drop-shadow-2xl">25€</span>
+                          <span className="text-gray-600 text-xl line-through">28€</span>
+                          <span className="text-orange-500 text-2xl font-bold">25€</span>
                         </div>
                       </div>
-                      <p className="text-white text-lg drop-shadow-2xl">Poule dure entière braisée ou en bouillon</p>
+                      <p className="text-black text-lg">Poule dure entière braisée ou en bouillon</p>
                     </div>
 
-                    <div className="bg-gray-800/20 rounded-lg p-6 border border-gray-700">
+                    <div className="bg-white/80 rounded-lg p-6 border border-gray-700">
                       <div className="flex justify-between items-start mb-2">
-                        <h4 className="text-white text-2xl font-bold drop-shadow-2xl">PORC BRAISÉ</h4>
-                        <span className="text-orange-500 text-2xl font-bold drop-shadow-2xl">15€</span>
+                        <h4 className="text-black text-2xl font-bold">PORC BRAISÉ</h4>
+                        <span className="text-orange-500 text-2xl font-bold">15€</span>
                       </div>
-                      <p className="text-white text-lg drop-shadow-2xl">Porc braisé aux épices africaines</p>
+                      <p className="text-black text-lg">Porc braisé aux épices africaines</p>
                     </div>
                   </div>
                 </div>
