@@ -2,7 +2,7 @@ import React from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Button } from "./components/ui/button";
-import { Phone, MapPin } from "lucide-react";
+import { Phone, MapPin, Clock } from "lucide-react";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -45,13 +45,51 @@ const Home = () => {
         </p>
 
         {/* Nous Trouver Section */}
-        <div className="border-2 border-orange-500 rounded-lg p-8 w-full max-w-md">
-          <h2 className="text-orange-500 text-2xl font-bold mb-6">Nous Trouver</h2>
+        <div className="border-2 border-orange-500 rounded-lg p-8 w-full max-w-2xl mb-16">
+          <h2 className="text-orange-500 text-3xl font-bold mb-8">Nous Trouver</h2>
           
-          <div className="flex items-center mb-4">
+          {/* Adresse */}
+          <div className="flex items-center justify-center mb-6">
             <MapPin className="w-6 h-6 text-red-500 mr-3" />
-            <div className="text-left">
-              <p className="text-orange-500 font-bold">ADRESSE :</p>
+            <div className="text-center">
+              <p className="text-orange-500 font-bold text-xl">ADRESSE :</p>
+              <p className="text-white text-lg font-medium">9 Rue Boucry, 75018 Paris</p>
+            </div>
+          </div>
+
+          {/* Horaires */}
+          <div className="flex items-center justify-center mb-6">
+            <Clock className="w-6 h-6 text-red-500 mr-3" />
+            <div className="text-center">
+              <p className="text-orange-500 font-bold text-xl">HORAIRES :</p>
+              <p className="text-white text-lg font-medium">7j/7 de 12h00-02h00</p>
+            </div>
+          </div>
+
+          {/* Réservations */}
+          <div className="flex items-center justify-center">
+            <Phone className="w-6 h-6 text-gray-400 mr-3" />
+            <div className="text-center">
+              <p className="text-orange-500 font-bold text-xl">RÉSERVATIONS :</p>
+              <p className="text-green-400 text-lg font-bold">06 86 85 40 17</p>
+              <p className="text-green-400 text-lg font-bold">01 42 00 46 70</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Spécialités Section */}
+      <div className="relative">
+        <div 
+          className="h-64 bg-cover bg-center relative"
+          style={{
+            backgroundImage: "url('https://customer-assets.emergentagent.com/job_luc-medard-resto/artifacts/5x6ysoje_Screenshot_20250818_023835_WeChat.jpg')",
+          }}
+        >
+          <div className="absolute inset-0 bg-black bg-opacity-50"></div>
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="bg-orange-500 text-white px-12 py-4 rounded-full">
+              <h2 className="text-2xl md:text-3xl font-bold">Nos Spécialités Franco-Africaines</h2>
             </div>
           </div>
         </div>
