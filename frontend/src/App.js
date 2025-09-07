@@ -188,6 +188,42 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Œuf dur, laitue, sauce Vinaigrette</p>
             </div>
           </div>
+        {/* SPÉCIALITÉS FRANCO-AFRICAINES Section - Copier/Coller exact de la 6ème capture */}
+        <div className="w-full max-w-4xl mx-auto mb-16">
+          {/* Image de décoration tropicale du restaurant */}
+          <div 
+            className="h-64 w-full bg-cover bg-center relative rounded-lg mb-8"
+            style={{
+              backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/11eequxw_20250907_011323.jpg')",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+            }}
+          >
+          </div>
+
+          {/* Titre SPÉCIALITÉS FRANCO-AFRICAINES avec bordure orange */}
+          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
+            <div className="flex items-center justify-center">
+              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
+                <span className="text-2xl">🍽️</span>
+              </div>
+              <h3 className="text-orange-500 text-2xl md:text-3xl font-bold text-center">SPÉCIALITÉS FRANCO-AFRICAINES</h3>
+            </div>
+          </div>
+
+          {/* Liste des spécialités */}
+          <div className="space-y-6">
+            {/* NDOLÉ VIANDE */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">NDOLÉ VIANDE</h4>
+                <span className="text-orange-500 text-2xl font-bold">15€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Plat traditionnel camerounais aux feuilles de ndolé et viande</p>
+            </div>
+          </div>
+        </div>
+
         </div>
       </div>
     </div>
