@@ -188,6 +188,10 @@ const Home = () => {
               <p className="text-gray-400 text-lg">Œuf dur, laitue, sauce Vinaigrette</p>
             </div>
           </div>
+
+        {/* Espace de fond noir entre la verdure et les entrées */}
+        <div className="w-full h-16 bg-black mb-8"></div>
+
         {/* SPÉCIALITÉS FRANCO-AFRICAINES Section - Copier/Coller exact de la 6ème capture */}
         <div className="w-full max-w-4xl mx-auto mb-16">
           {/* Image de décoration tropicale du restaurant */}
