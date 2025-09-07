@@ -291,6 +291,19 @@ const Home = () => {
                   <p className="text-gray-400 text-lg">Quart de poulet braisé à l'africaine</p>
                 </div>
 
+                {/* Espace avec image de poulet entre les menus */}
+                <div 
+                  className="h-32 w-full rounded-lg"
+                  style={{
+                    backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/9bh02isi_Screenshot_20250907_235953_Gallery.jpg')",
+                    backgroundSize: "cover",
+                    backgroundRepeat: "no-repeat",
+                    backgroundPosition: "center center",
+                    filter: "brightness(1.2) contrast(1.1) saturate(1.3)",
+                  }}
+                >
+                </div>
+
                 <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
                   <div className="flex justify-between items-start mb-2">
                     <h4 className="text-white text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
