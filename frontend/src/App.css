@@ -20,6 +20,23 @@ html, body, #root, .App {
   background-color: #000000;
 }
 
+/* Cacher la bande "Made with Emergent" */
+div[style*="position: fixed"][style*="bottom: 0"] {
+  display: none !important;
+}
+
+iframe[src*="emergent"] {
+  display: none !important;
+}
+
+[class*="emergent"], [id*="emergent"] {
+  display: none !important;
+}
+
+.emergent-badge, .emergent-branding {
+  display: none !important;
+}
+
 /* Custom scrollbar for dark theme */
 ::-webkit-scrollbar {
   width: 8px;
