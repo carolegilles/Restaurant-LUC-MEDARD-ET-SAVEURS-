@@ -299,18 +299,19 @@ const Home = () => {
             className="space-y-6 relative p-8 rounded-lg"
             style={{
               backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-              backgroundSize: "cover",
+              backgroundSize: "100% auto",
               backgroundRepeat: "no-repeat",
               backgroundPosition: "center center",
-              transform: "scaleX(1.5)",
-              filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
+              transform: "rotate(90deg) scale(1.2)",
+              transformOrigin: "center center",
+              filter: "brightness(1.5) contrast(1.3) saturate(1.5)",
             }}
           >
-            <div className="absolute inset-0 bg-black/20 rounded-lg"></div>
+            <div className="absolute inset-0 bg-black/15 rounded-lg"></div>
             
-            <div className="relative z-10 space-y-6" style={{ transform: "scaleX(0.67)" }}>
+            <div className="relative z-10 space-y-6" style={{ transform: "rotate(-90deg) scale(0.83)" }}>
               {/* POULET BRAISÉ 1/2 */}
-              <div className="bg-gray-800/40 rounded-lg p-6 border border-gray-700">
+              <div className="bg-gray-800/35 rounded-lg p-6 border border-gray-700">
                 <div className="flex justify-between items-start mb-2">
                   <h4 className="text-white text-2xl font-bold">POULET BRAISÉ 1/2</h4>
                   <span className="text-orange-500 text-2xl font-bold">15€</span>
@@ -319,7 +320,7 @@ const Home = () => {
               </div>
 
               {/* POULE BRAISÉ ENTIÈRE */}
-              <div className="bg-gray-800/40 rounded-lg p-6 border border-gray-700">
+              <div className="bg-gray-800/35 rounded-lg p-6 border border-gray-700">
                 <div className="flex justify-between items-start mb-2">
                   <h4 className="text-white text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
                   <div className="flex items-center space-x-2">
@@ -331,7 +332,7 @@ const Home = () => {
               </div>
 
               {/* PORC BRAISÉ */}
-              <div className="bg-gray-800/40 rounded-lg p-6 border border-gray-700">
+              <div className="bg-gray-800/35 rounded-lg p-6 border border-gray-700">
                 <div className="flex justify-between items-start mb-2">
                   <h4 className="text-white text-2xl font-bold">PORC BRAISÉ</h4>
                   <span className="text-orange-500 text-2xl font-bold">15€</span>
