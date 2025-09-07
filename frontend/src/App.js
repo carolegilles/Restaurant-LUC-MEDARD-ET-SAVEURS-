@@ -311,15 +311,14 @@ const Home = () => {
                 className="bg-gray-800/30 rounded-lg p-6 border border-gray-700 relative overflow-hidden"
                 style={{
                   backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-                  backgroundSize: "cover",
+                  backgroundSize: "200% 120%",
                   backgroundRepeat: "no-repeat",
                   backgroundPosition: "center center",
-                  transform: "scaleX(1.4) scaleY(0.8)",
-                  filter: "brightness(1.3) contrast(1.2) saturate(1.3)",
+                  filter: "brightness(1.4) contrast(1.2) saturate(1.3)",
                 }}
               >
-                <div className="absolute inset-0 bg-black/40 rounded-lg"></div>
-                <div className="relative z-10" style={{ transform: "scaleX(0.71) scaleY(1.25)" }}>
+                <div className="absolute inset-0 bg-black/35 rounded-lg"></div>
+                <div className="relative z-10">
                   <div className="flex justify-between items-start mb-2">
                     <h4 className="text-white text-2xl font-bold">POULE BRAISÉ ENTIÈRE</h4>
                     <div className="flex items-center space-x-2">
