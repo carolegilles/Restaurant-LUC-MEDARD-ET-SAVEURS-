@@ -293,7 +293,7 @@ const Home = () => {
                       backgroundSize: "120%",
                       backgroundRepeat: "no-repeat",
                       backgroundPosition: "center center",
-                      transform: "rotate(-8deg) scale(1.1)",
+                      transform: "rotate(-15deg) scale(1.1)",
                       transformOrigin: "center center",
                       filter: "brightness(1.4) contrast(1.3) saturate(1.5)",
                     }}
