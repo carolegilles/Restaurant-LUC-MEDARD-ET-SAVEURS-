@@ -78,7 +78,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* Spécialités Section avec image de crevettes */}
+      {/* Spécialités Section - Copier/Coller exact */}
       <div className="relative mb-16 w-full">
         <div 
           className="h-96 w-full bg-cover bg-center relative"
@@ -88,16 +88,15 @@ const Home = () => {
             backgroundPosition: "center",
           }}
         >
-          <div className="absolute inset-0 bg-black bg-opacity-20"></div>
           <div className="absolute inset-0 flex items-center justify-center">
-            <div className="bg-orange-500 text-white px-16 py-6 rounded-full shadow-2xl">
+            <div className="bg-orange-500 text-white px-16 py-4 rounded-full shadow-2xl">
               <h2 className="text-3xl md:text-4xl font-bold whitespace-nowrap">Nos Spécialités Franco-Africaines</h2>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Menu Section */}
+      {/* Menu Section - Copier/Coller exact */}
       <div className="px-6 py-16 text-center">
         <div className="mb-8">
           <h2 className="text-6xl md:text-7xl font-bold mb-4">
@@ -109,13 +108,13 @@ const Home = () => {
           </h2>
         </div>
 
-        {/* Nos Section Start */}
+        {/* Nos Section - Copier/Coller exact */}
         <div className="border-2 border-orange-500 rounded-lg p-8 w-full max-w-2xl mx-auto">
           <div className="flex items-center justify-center">
-            <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
-              <span className="text-2xl">🍽️</span>
+            <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center mr-4">
+              <span className="text-3xl">🍽️</span>
             </div>
-            <h3 className="text-orange-500 text-3xl font-bold">Nos</h3>
+            <h3 className="text-orange-500 text-4xl font-bold">Nos</h3>
           </div>
         </div>
       </div>
