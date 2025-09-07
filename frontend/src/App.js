@@ -337,6 +337,9 @@ const Home = () => {
                 <p className="text-gray-400 text-lg">Porc braisé aux épices africaines</p>
               </div>
             </div>
+          </div>
+        </div>
+
         </div>
       </div>
     </div>
