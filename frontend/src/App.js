@@ -287,11 +287,9 @@ const Home = () => {
                 className="absolute top-0 left-0 right-0 h-80 rounded-lg"
                 style={{
                   backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-                  backgroundSize: "200% 300%",
+                  backgroundSize: "100% 250%",
                   backgroundRepeat: "no-repeat", 
-                  backgroundPosition: "center center",
-                  transform: "rotate(90deg)",
-                  transformOrigin: "center center",
+                  backgroundPosition: "center 40%",
                   filter: "brightness(1.4) contrast(1.2) saturate(1.4)",
                 }}
               >
