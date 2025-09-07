@@ -79,18 +79,42 @@ const Home = () => {
       </div>
 
       {/* Spécialités Section */}
-      <div className="relative">
+      <div className="relative mb-16">
         <div 
-          className="h-64 bg-cover bg-center relative"
+          className="h-80 bg-cover bg-center relative"
           style={{
             backgroundImage: "url('https://customer-assets.emergentagent.com/job_luc-medard-resto/artifacts/5x6ysoje_Screenshot_20250818_023835_WeChat.jpg')",
+            backgroundPosition: "center center",
           }}
         >
-          <div className="absolute inset-0 bg-black bg-opacity-50"></div>
+          <div className="absolute inset-0 bg-black bg-opacity-30"></div>
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="bg-orange-500 text-white px-12 py-4 rounded-full">
               <h2 className="text-2xl md:text-3xl font-bold">Nos Spécialités Franco-Africaines</h2>
             </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Menu Section */}
+      <div className="px-6 py-16 text-center">
+        <div className="mb-8">
+          <h2 className="text-6xl md:text-7xl font-bold mb-4">
+            <span className="text-white">Notre </span>
+            <span className="text-orange-500">Menu</span>
+          </h2>
+          <h2 className="text-6xl md:text-7xl font-bold text-orange-500">
+            Complet
+          </h2>
+        </div>
+
+        {/* Nos Section Start */}
+        <div className="border-2 border-orange-500 rounded-lg p-8 w-full max-w-2xl mx-auto">
+          <div className="flex items-center justify-center">
+            <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
+              <span className="text-2xl">🍽️</span>
+            </div>
+            <h3 className="text-orange-500 text-3xl font-bold">Nos</h3>
           </div>
         </div>
       </div>
