@@ -146,6 +146,49 @@ const Home = () => {
             </div>
           </div>
         </div>
+
+        {/* ENTRÉES Section - Copier/Coller exact de la 5ème capture */}
+        <div className="w-full max-w-4xl mx-auto mb-16">
+          {/* Titre ENTRÉES avec bordure orange */}
+          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
+            <div className="flex items-center justify-center">
+              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
+                <span className="text-2xl">🥗</span>
+              </div>
+              <h3 className="text-orange-500 text-3xl md:text-4xl font-bold">ENTRÉES</h3>
+            </div>
+          </div>
+
+          {/* Liste des entrées */}
+          <div className="space-y-6">
+            {/* Salade d'Avocat crevettes */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">Salade d'Avocat crevettes</h4>
+                <span className="text-orange-500 text-2xl font-bold">12€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Avocat, Crevette, Sauce Cocktail</p>
+            </div>
+
+            {/* Salade de Crudités */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">Salade de Crudités</h4>
+                <span className="text-orange-500 text-2xl font-bold">8€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Laitue, carottes, oignons, Tomates</p>
+            </div>
+
+            {/* Œuf Mayonnaise */}
+            <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
+              <div className="flex justify-between items-start mb-2">
+                <h4 className="text-white text-2xl font-bold">Œuf Mayonnaise</h4>
+                <span className="text-orange-500 text-2xl font-bold">5,50€</span>
+              </div>
+              <p className="text-gray-400 text-lg">Œuf dur, laitue, sauce Vinaigrette</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
