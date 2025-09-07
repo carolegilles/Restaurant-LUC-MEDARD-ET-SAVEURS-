@@ -288,9 +288,10 @@ const Home = () => {
                   className="space-y-6 relative p-6"
                   style={{
                     backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/9bh02isi_Screenshot_20250907_235953_Gallery.jpg')",
-                    backgroundSize: "95%",
+                    backgroundSize: "110%",
                     backgroundRepeat: "no-repeat",
                     backgroundPosition: "center center",
+                    transform: "rotate(-5deg)",
                     filter: "brightness(1.4) contrast(1.3) saturate(1.5)",
                   }}
                 >
