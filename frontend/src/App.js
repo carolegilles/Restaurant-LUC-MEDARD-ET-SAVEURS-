@@ -282,23 +282,10 @@ const Home = () => {
           </div>
         </div>
 
-        {/* BRAISÉS AFRICAINS Section - Copier/Coller exact de la 8ème capture */}
-        <div className="w-full mb-16">
-          {/* Image de poulet braisé en fond d'écran - étirée sur toute la largeur */}
-          <div 
-            className="h-40 w-screen bg-cover bg-center relative -mx-6 md:-mx-8 lg:-mx-12 mb-8 overflow-hidden"
-            style={{
-              backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-              filter: "brightness(1.2) contrast(1.1) saturate(1.3)",
-            }}
-          >
-            <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/30"></div>
-          </div>
-
+        {/* BRAISÉS AFRICAINS Section - avec poulet en fond d'écran pour réduire la longueur */}
+        <div className="w-full max-w-4xl mx-auto mb-16">
           {/* Titre BRAISÉS AFRICAINS avec bordure orange */}
-          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8 max-w-4xl mx-auto">
+          <div className="border-2 border-orange-500 rounded-lg p-6 mb-8">
             <div className="flex items-center justify-center">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-4">
                 <span className="text-2xl">🔥</span>
@@ -307,8 +294,19 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Liste des braisés */}
-          <div className="space-y-6">
+          {/* Liste des braisés avec image de poulet en fond */}
+          <div 
+            className="space-y-6 relative p-8 rounded-lg"
+            style={{
+              backgroundImage: "url('https://customer-assets.emergentagent.com/job_medard-gastro/artifacts/q4h24upm_Screenshot_20240229_085255.jpg')",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+              filter: "brightness(1.1) contrast(1.05)",
+            }}
+          >
+            <div className="absolute inset-0 bg-black/70 rounded-lg"></div>
+            
+            <div className="relative z-10 space-y-6">
             {/* POULET BRAISÉ 1/2 */}
             <div className="bg-gray-800 rounded-lg p-6 border border-gray-700">
               <div className="flex justify-between items-start mb-2">
